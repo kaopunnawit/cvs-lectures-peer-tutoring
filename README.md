@@ -38,6 +38,7 @@ The dedicated EKG deck in [`ekg/`](ekg/README.md) has 6 more sections (23 concep
 - **`student.html`** (also `index.html` and `dist/deck.html`): Present / Browse, **Core only**, light/dark, full screen. Concept cards open with a Thai key-points box, then the card with cloze blanks (Space next blank, Enter all, R hide, click to flip) and figures that zoom on click; any flowchart or map sits under the card. The Thai **Explanation** panel (L) starts closed. Questions reveal on click: green/red, Thai bullets, recall notes.
 - **`tutor.html`** (also `dist/notes.html`): the same card order with every answer and blank shown, Thai tutor notes beyond the slides with ASCII diagrams, the 5-video recording plan, an "Understand it: the 80%" summary per section and a SAY line for every concept and core question.
 - **`student.pdf`**: A4 handout. Cover with QR codes and a contents table with real page numbers; one page per concept with numbered empty blanks; its quiz in two columns right after it (no answers); then the answer key with Thai explanations, the blank answers, and the Thai key points and explanations. All page references are checked after a second pass.
+- **Reset progress** (student deck bar): revealed blanks, answers and your place are kept in this browser only, so another browser or device starts empty; this button clears them all.
 
 ## Build
 
